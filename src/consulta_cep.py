@@ -35,3 +35,6 @@ if __name__ == "__main__":
         endereco = consultar_cep(cep) 
         if endereco: 
             print( cep, endereco["logradouro"], endereco["bairro"] )
+
+
+
