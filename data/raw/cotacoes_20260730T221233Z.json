@@ -1,0 +1,28 @@
+{
+  "USDBRL": {
+    "code": "USD",
+    "codein": "BRL",
+    "name": "Dólar Americano/Real Brasileiro",
+    "high": "5.1284",
+    "low": "5.0569",
+    "varBid": "-0.0498",
+    "pctChange": "-0.971309",
+    "bid": "5.0773",
+    "ask": "5.0803",
+    "timestamp": "1785449449",
+    "create_date": "2026-07-30 19:10:49"
+  },
+  "EURBRL": {
+    "code": "EUR",
+    "codein": "BRL",
+    "name": "Euro/Real Brasileiro",
+    "high": "5.87544",
+    "low": "5.82072",
+    "varBid": "-0.04216",
+    "pctChange": "-0.717565",
+    "bid": "5.83328",
+    "ask": "5.83465",
+    "timestamp": "1785449452",
+    "create_date": "2026-07-30 19:10:52"
+  }
+}
