@@ -10,4 +10,4 @@ transforma com Pandas e carrega em PostgreSQL e MongoDB Atlas.
 2. pip install -r requirements.txt
 3. python src/pipeline.py
 
-![Diagrama da Arquitetura](pipeline-cambio\pipeline-cambio.png)
+![Diagrama da Arquitetura](./pipeline-cambio.png)
